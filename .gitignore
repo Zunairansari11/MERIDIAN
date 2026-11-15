@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+*.log
+data/products.parquet
+data/external_predictions_before_revalidation.csv
+main_backup_45_pass.py
+main_before_evidence_fix.py
+
+data/*.csv
+!data/external_evaluation_summary.csv

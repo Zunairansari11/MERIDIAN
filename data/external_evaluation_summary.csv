@@ -1,0 +1,16 @@
+attribute,model,verified_cases,correct,accuracy_percent,identified_cases,coverage_percent
+product_type,Rules,30,27,90.0,28,93.33
+product_type,LLM Raw,30,26,86.67,26,86.67
+product_type,LLM Validated,30,26,86.67,26,86.67
+colour,Rules,7,4,57.14,4,57.14
+colour,LLM Raw,7,4,57.14,4,57.14
+colour,LLM Validated,7,4,57.14,4,57.14
+material,Rules,11,6,54.55,6,54.55
+material,LLM Raw,11,11,100.0,11,100.0
+material,LLM Validated,11,11,100.0,11,100.0
+fit,Rules,17,5,29.41,5,29.41
+fit,LLM Raw,17,16,94.12,16,94.12
+fit,LLM Validated,17,16,94.12,16,94.12
+pattern,Rules,24,16,66.67,17,70.83
+pattern,LLM Raw,24,18,75.0,21,87.5
+pattern,LLM Validated,24,16,66.67,16,66.67
