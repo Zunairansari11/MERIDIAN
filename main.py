@@ -444,8 +444,11 @@ def llm_extract_product(title, description):
             "prompt": prompt,
             "format": "json",
             "stream": False,
+            "keep_alive": "30m",
+            "think": False,
             "options": {
-                "temperature": 0
+                "temperature": 0,
+                "num_predict": 250
             }
         },
         timeout=300
