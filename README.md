@@ -194,3 +194,20 @@ Future improvements may include:
 MERIDIAN explores how structured product intelligence can be built from unstructured fashion catalogue data by combining deterministic extraction, local language models, evidence validation, and measurable evaluation.
 
 It aims to make AI-assisted product enrichment more transparent, testable, and reliable rather than treating generated predictions as automatically correct.
+
+## Dashboard Screenshots
+
+### Overview
+![MERIDIAN Overview](screenshots/01-overview.png)
+
+### Catalogue Analysis
+![Catalogue Analysis](screenshots/02-catalogue-analysis.png)
+
+### Attribute Enrichment
+![Attribute Enrichment](screenshots/03-attribute-enrichment.png)
+
+### Model Comparison
+![Model Comparison](screenshots/04-model-comparsion.png)
+
+### Testing Lab
+![Testing Lab](screenshots/05-testing-lab.png)
