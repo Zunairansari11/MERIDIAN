@@ -126,7 +126,6 @@ git clone https://github.com/Zunairansari11/MERIDIAN.git
 cd MERIDIAN
 ```
  
-Access to this private repository is required.
  
 ### 2. Create a Virtual Environment
  
